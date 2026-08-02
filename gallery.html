@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Event Gallery — Mobile Bartending NYC, NJ & CT | TipsyThirst</title>
+<meta name="description" content="Photos from real TipsyThirst events: signature cocktails, branded serves, seasonal builds, and our signature mobile bar across the Tri-State Area.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=1">
+
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="logo" href="index.html">Tipsy<span class="th">Thirst</span></a>
+    <nav class="nav-links">
+      <a href="weddings.html">Weddings</a>
+      <a href="corporate.html">Corporate</a>
+      <a href="parties.html">Parties</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html" style="color:#E76E50;font-weight:700">Gallery</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a class="callbtn" href="tel:13478393121"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="flex:0 0 auto"><path d="M17 1H7c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-2-2-2zm-5 21c-.83 0-1.5-.67-1.5-1.5S11.17 19 12 19s1.5.67 1.5 1.5S12.83 22 12 22zm5-4H7V4h10v14z"/></svg> Call (347) 839-3121</a>
+      <a class="pill" href="contact.html">Book Your Event</a>
+    </nav>
+    <button class="menu-btn" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+  </div>
+</header>
+<section class="page-hero">
+  <div class="wrap">
+    <div class="eyebrow">Past Events</div>
+    <h1>The <span class="gold">Gallery</span></h1>
+    <p>Real drinks from real events across NYC, NJ &amp; CT. Every build is custom &mdash; tap any photo to see it up close.</p>
+  </div>
+</section>
+<section class="sec" style="padding-top:56px">
+  <div class="wrap">
+    <div class="gallery-full">
+      <img src="https://www.tipsythirst.com/assets/tipsy-thirst-bar-DNMM5oet.jpeg" alt="TipsyThirst branded mobile bar with greenery wall" loading="lazy">
+      <img src="https://www.tipsythirst.com/assets/event-rainbow-cocktail-CHh-VWnI.jpg" alt="Rainbow layered cocktail with orchid and lime garnish" loading="lazy">
+      <img src="https://www.tipsythirst.com/assets/event-tipsy-chanel-TkLBNq0r.jpg" alt="Custom branded cocktail in pink glass" loading="lazy">
+      <img src="https://www.tipsythirst.com/assets/event-1-PTCJC_on.jpg" alt="Strawberry mojito with fresh mint garnish" loading="lazy">
+      <img src="https://www.tipsythirst.com/assets/event-2-C4-8Tr5Q.jpg" alt="Mango chamoy cocktail with Tipsy Thirst branding" loading="lazy">
+      <img src="https://www.tipsythirst.com/assets/event-3-D8ggmry5.jpg" alt="Fresh lime and mint cocktail" loading="lazy">
+      <img src="https://www.tipsythirst.com/assets/event-4-DhVDr8CM.jpg" alt="Spiced apple cider cocktail with whipped topping" loading="lazy">
+      <img src="https://www.tipsythirst.com/assets/event-5-Dv7UMIfN.jpg" alt="It's 5 o'clock branded bottle with blue cocktail" loading="lazy">
+      <img src="https://www.tipsythirst.com/assets/event-6-D96TLcL3.jpg" alt="Banana garnished martini" loading="lazy">
+      <img src="https://www.tipsythirst.com/assets/event-7-DgG_Nrgi.jpg" alt="Orange garnished cocktail against greenery" loading="lazy">
+      <img src="https://www.tipsythirst.com/assets/event-9-CGInt8XS.jpg" alt="Craft cocktail from a TipsyThirst event" loading="lazy">
+      <img src="https://www.tipsythirst.com/assets/cheers-v2UyQHVw.jpg" alt="Guests toasting with cocktails" loading="lazy">
+    </div>
+    <div class="center" style="margin-top:40px"><a class="btn btn-blue" href="contact.html">Book Your Own <span>&rarr;</span></a> <a class="link" href="https://www.instagram.com/tipsythirst" target="_blank" rel="noopener" style="margin-left:14px">More on Instagram <span class="c">&rsaquo;</span></a></div>
+  </div>
+</section>
+<section class="cta">
+  <div class="wrap">
+    <div class="eyebrow gold">Dates book fast &mdash; especially weekends</div>
+    <h2 style="margin-top:10px">Let&rsquo;s Make Your Next Event <span class="gold">Unforgettable</span></h2>
+    <p>Tell us the occasion, the date, and the guest count &mdash; we&rsquo;ll come back with a custom menu and a clear estimate. Garnishes and menu design are always included.</p>
+    <a class="btn btn-gold" href="contact.html">Book Your Event <span>&rarr;</span></a>
+    <small>or call <a href="tel:13478393121" style="color:#fff;font-weight:700">(347) 839-3121</a></small>
+  </div>
+</section>
+<div class="lb" id="lb"><span class="x">&times;</span><img id="lbimg" src="" alt=""></div>
+<script>(function(){var lb=document.getElementById('lb'),i=document.getElementById('lbimg');
+document.querySelectorAll('.gallery-full img').forEach(function(m){
+m.addEventListener('click',function(){i.src=m.src;lb.classList.add('open');});});
+lb.addEventListener('click',function(){lb.classList.remove('open');i.src='';});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open');});})();</script>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot">
+        <div class="bm"><span class="y">Tipsy</span><span class="w">Thirst</span></div>
+        <p>A fully mobile craft-cocktail bar serving weddings, corporate events, and private parties across NYC, New Jersey &amp; Connecticut. Where the drinks are delicious and great memories are made.</p>
+      </div>
+      <div class="foot"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="weddings.html">Weddings</a></li><li><a href="corporate.html">Corporate Events</a></li><li><a href="parties.html">Private Parties</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+      <div class="foot"><h4>Services</h4><ul><li><a href="menu.html">Custom Cocktail Menus</a></li><li><a href="menu.html">Zero-Proof &amp; Mocktails</a></li><li><a href="corporate.html">Event Staffing</a></li><li><a href="contact.html">Full-Service Bar Catering</a></li></ul></div>
+      <div class="foot"><h4>Get in Touch</h4><ul><li><a href="tel:13478393121">(347) 839-3121</a></li><li><a href="mailto:911Tipsythirst@gmail.com">911Tipsythirst@gmail.com</a></li><li><a href="https://www.instagram.com/tipsythirst" target="_blank" rel="noopener">@TipsyThirst</a></li><li>Based in Howard Beach, NY</li><li>Serving NYC &middot; NJ &middot; CT</li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>Certified bartender &middot; Military &amp; student discounts available</span><span>&copy; 2026 Tipsy Thirst. All rights reserved.</span></div>
+  </div>
+</footer>
+<div class="mobilecall"><a class="call" href="tel:13478393121">&#9742; Call Now</a><a class="book" href="contact.html">Book Your Event</a></div>
+</body>
+</html>
